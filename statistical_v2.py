@@ -36,7 +36,7 @@ import random
 
 from sklearn.ensemble import GradientBoostingRegressor
 
-_LOTO_CSV = "/Users/4c/Desktop/GHQ/data/loto7hh_4584_k23.csv"
+_LOTO_CSV = "/data/loto7hh_4584_k23.csv"
 _ap = argparse.ArgumentParser(add_help=False)
 _ap.add_argument("--no-plot", action="store_true")
 _ARGS, _ = _ap.parse_known_args()
@@ -179,11 +179,3 @@ qiskit_machine_learning        0.8.3
 Python version                 3.11.13        
 OS Apple                       Darwin 
 """
-
-
-
-
-
-
-
-
